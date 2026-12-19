@@ -57,7 +57,7 @@
     "@vue/test-utils_v3": "npm:@vue/test-utils@^2.3.2",
     "@vvo/tzdb": "6.105.0",
     "ace-builds": "1.16.0",
-    "apexcharts": "3.37.2",
+    "apexcharts": "8.10.1",
     "app-module-path": "2.2.0",
     "axios": "0.27.2",
     "babel-jest": "29.5.0",
